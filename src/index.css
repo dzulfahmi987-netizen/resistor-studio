@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Subtle workbench grid background */
+.workbench-grid {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(148, 163, 184, 0.14) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Metallic sheen for resistor leads and gold/silver bands */
+.metallic-gold {
+  background: linear-gradient(180deg, #f7df8b 0%, #d4a428 45%, #f5d873 70%, #9f7514 100%);
+}
+
+.metallic-silver {
+  background: linear-gradient(180deg, #f1f5f9 0%, #94a3b8 48%, #e2e8f0 72%, #64748b 100%);
+}
